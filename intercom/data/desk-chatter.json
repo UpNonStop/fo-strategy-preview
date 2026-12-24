@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "updated": "2026-12-24",
+ "about": "Program news for the ticker, one line per program per day, kept 21 days. A line whose end date is still ahead stays until that date. Each fact was confirmed on the program's own site. Written by tools/desk_chatter.py.",
+ "programs": {
+  "10": {
+   "n": "Hilton",
+   "f": "10-hilton",
+   "c": "Hotels"
+  },
+  "11": {
+   "n": "IHG",
+   "f": "11-ihg",
+   "c": "Hotels"
+  },
+  "12": {
+   "n": "Hyatt",
+   "f": "12-hyatt",
+   "c": "Hotels"
+  },
+  "16": {
+   "n": "Radisson",
+   "f": "16-radisson",
+   "c": "Hotels"
+  },
+  "17": {
+   "n": "United",
+   "f": "17-united",
+   "c": "US airlines"
+  },
+  "19": {
+   "n": "American",
+   "f": "19-american",
+   "c": "US airlines"
+  },
+  "24": {
+   "n": "Atmos Rewards",
+   "f": "24-atmos-rewards",
+   "c": "US airlines"
+  },
+  "33": {
+   "n": "Cathay",
+   "f": "33-cathay",
+   "c": "Partner airlines"
+  }
+ },
+ "lines": [
+  {
+   "key": "hilton-more-points-2026-12",
+   "program": 10,
+   "pillar": "E",
+   "text": "More Points to Play: 3,000 bonus at luxury stays through Dec 31",
+   "date": "2026-12-23",
+   "ends": "2026-12-31",
+   "announced": false
+  },
+  {
+   "key": "ihg-2x-q1-2027",
+   "program": 11,
+   "pillar": "E",
+   "text": "2X points from the 2nd stay, Jan 1 to Mar 31 2027",
+   "date": "2026-12-23",
+   "ends": "2027-03-31",
+   "announced": true
+  },
+  {
+   "key": "united-pqp-status-2027",
+   "program": 17,
+   "pillar": "R",
+   "text": "Premier status from Jan 1 2027: PQP only, Silver at 6,000",
+   "date": "2026-12-23",
+   "ends": null,
+   "announced": true
+  },
+  {
+   "key": "aa-silverbird-2027",
+   "program": 19,
+   "pillar": "R",
+   "text": "AAdvantage Silverbird at 10,000 Loyalty Points, May 4 2027",
+   "date": "2026-12-23",
+   "ends": null,
+   "announced": true
+  },
+  {
+   "key": "cathay-hilton-convert-2026-12",
+   "program": 33,
+   "pillar": "B",
+   "text": "Hilton 10,000 points convert to 2,000 Asia Miles through Jan 4",
+   "date": "2026-12-23",
+   "ends": "2027-01-04",
+   "announced": false
+  },
+  {
+   "key": "atmos-status-match-2026-12",
+   "program": 24,
+   "pillar": "R",
+   "text": "Southwest, Delta, United flyers: 6-month status match, open until Jan 31",
+   "date": "2026-12-22",
+   "ends": "2027-01-31",
+   "announced": false
+  },
+  {
+   "key": "radisson-revolut-transfer-2026-12",
+   "program": 16,
+   "pillar": "B",
+   "text": "New Revolut link: RevPoints transfer at 1:3, 25% bonus through Dec 31",
+   "date": "2026-12-17",
+   "ends": "2026-12-31",
+   "announced": false
+  },
+  {
+   "key": "hyatt-etihad-transfer-2026-12",
+   "program": 12,
+   "pillar": "B",
+   "text": "Etihad Guest miles convert to Hyatt points at 2.5:1 from Dec 10",
+   "date": "2026-12-10",
+   "ends": null,
+   "announced": false
+  }
+ ]
+}

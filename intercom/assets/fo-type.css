@@ -1,0 +1,28 @@
+/* Line-break and wrap system for every First Officer page.
+   Headlines balance, body copy prefers even last lines, and short UI labels never hyphenate. */
+
+.nw{white-space:nowrap}
+.fo-ss-br{display:block}
+br.br-d{display:none}
+@media (min-width:761px){
+  br.br-d{display:inline}
+}
+
+h1,h2,h3,.hh,.hd1,.h2,.h3,.nxh{
+  text-wrap:balance;
+  -webkit-hyphens:none;
+  hyphens:none;
+}
+p,li,.sub,.lede,.lead,.copy,.msub,.fine,figcaption,blockquote,dd,label{
+  text-wrap:pretty;
+}
+h1,h2,h3,h4,.hh,.hd1,.h2,.btn,button,.mpill,.kick,.pill,.dk-t,.ln-node,nav a{
+  -webkit-hyphens:none;
+  hyphens:none;
+}
+
+/* homepage hero subhead: keep the two sentences intact on a wide screen */
+.h-full .sub{text-wrap:pretty}
+@media (min-width:900px){
+  .h-full .sub{max-width:42em}
+}
